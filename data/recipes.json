@@ -1,0 +1,47 @@
+[
+  {
+    "id": "11fc39d8-05ef-4a6a-b7c9-6e84d5a1cf8b",
+    "name": "Plov",
+    "cuisine": "Uzbek",
+    "difficulty": "medium",
+    "cookingTime": 90,
+    "createdAt": "2027-01-10T09:00:00.000Z",
+    "updatedAt": "2027-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "13eb8453-6dbd-419a-862b-bbdcfacb232a",
+    "name": "Pasta Carbonara",
+    "cuisine": "Italian",
+    "difficulty": "easy",
+    "cookingTime": 25,
+    "createdAt": "2027-01-10T10:00:00.000Z",
+    "updatedAt": "2027-01-10T10:00:00.000Z"
+  },
+  {
+    "id": "bc7cf0cb-2486-49cb-9744-53c9fbb712a3",
+    "name": "Beshbarmak",
+    "cuisine": "Kazakh",
+    "difficulty": "hard",
+    "cookingTime": 180,
+    "createdAt": "2027-01-10T11:00:00.000Z",
+    "updatedAt": "2027-01-10T11:00:00.000Z"
+  },
+  {
+    "id": "0697c791-25c1-464c-bf35-24acd0792340",
+    "name": "Omelette",
+    "cuisine": "French",
+    "difficulty": "easy",
+    "cookingTime": 10,
+    "createdAt": "2027-01-10T12:00:00.000Z",
+    "updatedAt": "2027-01-10T12:00:00.000Z"
+  },
+  {
+    "id": "1b220ce6-329f-423e-9388-838225eb2a93",
+    "name": "Sushi Rolls",
+    "cuisine": "Japanese",
+    "difficulty": "hard",
+    "cookingTime": 60,
+    "createdAt": "2027-01-10T13:00:00.000Z",
+    "updatedAt": "2027-01-10T13:00:00.000Z"
+  }
+]
